@@ -1,27 +1,96 @@
-SpAI – Satellite Performance & Anomaly Intelligence
+🛰 SpAI - Satellite Performance & Anomaly Intelligence System
 
-🚀 Deep learning-based NLP system to detect anomalies in satellite telemetry communication logs.
+A *Deep Learning-based system* designed to detect anomalies from satellite telemetry communication logs, helping monitor satellite health and predict faults.
 
-🔧 Tech Stack
-- Python, TensorFlow, Keras, NLTK, Pandas, Matplotlib
+---
 
-📁 Project Structure
-- spaiapp.py: Final app script (runs locally or can be deployed)
-- spai_model.keras: Trained LSTM model
-- label_encoder.pkl, scaler.pkl: Preprocessing encoders
-- training_curves.png, confusion_matrix.png: Visual performance
-- SpAI.ipynb: Full development + experiments
-- requirements.txt: All dependencies
+🚀 Project Overview
 
-💡 Problem Statement
-To build a deep learning solution capable of detecting anomalies from structured telemetry communication logs to aid satellite monitoring systems.
+SpAI analyzes satellite telemetry data features to predict if the communication signals indicate *normal* operation or an *anomaly*. The system uses a deep learning model trained on real telemetry logs and provides helpful precaution suggestions for detected anomalies.
 
-📊 Model Details
-- Model: LSTM-based binary classifier
-- Optimizer: Adam | Loss: Binary Crossentropy
-- Accuracy: 95%+ on validation set
+---
 
-🚀 How to Run
-```bash
-pip install -r requirements.txt
-python spaiapp.py
+🛠 Tech Stack
+
+- Python  
+- Streamlit (for interactive web app UI)  
+- TensorFlow / Keras (Deep Learning model)  
+- scikit-learn (preprocessing & label encoding)  
+- pandas (data handling)  
+- joblib (model and scaler persistence)  
+
+---
+
+⚙ Setup Instructions (Local)
+
+1. *Clone the repo:*  
+   ```bash
+   git clone https://github.com/riyamittal13/SpAI.git
+   cd SpAI
+
+2. Install dependencies
+   ```bash
+   pip install -r requirements.txt
+
+3. Run the Streamlit app:
+   streamlit run app.py
+
+---
+
+🖥 Usage
+
+Enter the 19 telemetry feature values in the input fields on the app UI.
+
+Click Predict to get the model's classification result:
+
+normal or anomaly
+
+If anomaly detected, recommended precautions will be displayed for further action.
+
+---
+
+📊 Model Performance Visualizations
+
+Training & Validation Loss Curve
+training_curves.png
+
+Confusion Matrix Heatmap
+confusion_matrix.png
+
+---
+
+⚠ Precautions
+
+When anomalies are detected, the app provides domain-specific suggestions like:
+
+Check for signal bias or offset mean too high/low.
+
+High variance investigate possible instability or outliers.
+
+Signal standard deviation too high inspect for noise spikes.
+
+Data skew detected distribution shifts. check for
+
+Run satellite diagnostics or health checks.
+
+---
+
+🌐 Deployment
+
+The app is deployed and live here:
+
+SpAl Live App
+
+---
+
+👩🏻‍💻 Author
+
+Riya Mittal
+
+GitHub: riyamittal13
+
+Email: your-email@example.com
+
+---
+
+Built with by ❤ Riya Mittal
