@@ -1,0 +1,3 @@
+label,precautions
+anomaly,"- 🔍 Check for signal bias or offset — mean too high/low.\n- 📈 High variance — investigate possible instability or outliers.\n- 📉 Signal standard deviation too high — inspect for noise spikes.\n- ↔ Data skew detected — check for distribution shifts.\n- 🛠 Run satellite diagnostics or health checks."
+normal,"No precautions needed."
